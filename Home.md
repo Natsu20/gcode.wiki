@@ -12,7 +12,6 @@ show you jupyter notebook
 >> text
 > citation
 
-
 command `psql -d $DB_name`
 
 [link](https://qiita.com/tbpgr/items/989c6badefff69377da7)
