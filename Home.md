@@ -2,10 +2,13 @@ Welcome to the gcode wiki!
 
 show you jupyter notebook
 
-#title
-- list1
---nest1
---nest2
+
+
+
+# jupyter notebook tips
+- .ipynb file convert to .py file
+  jupyter nbconvert \-\-to python ./bin/jupyter.py.ipynb
+  
 
 > citation
 >> text
