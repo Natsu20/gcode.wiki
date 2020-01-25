@@ -7,7 +7,7 @@ show you jupyter notebook
 
 # jupyter notebook tips
 - .ipynb file convert to .py file
-  jupyter nbconvert `--to python ./bin/jupyter.py.ipynb`
+`jupyter nbconvert --to python ./bin/jupyter.py.ipynb`
   
 
 > citation
